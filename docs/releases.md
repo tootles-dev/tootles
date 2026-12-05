@@ -91,4 +91,4 @@ Every platform runs formatting, Clippy, and Rust tests before compiling its rele
 
 The workflow uploads release assets to a new draft and publishes it only after all uploads succeed. It refuses to overwrite an existing release. If an upload or final publication fails, inspect the draft before recovery: either publish it after confirming all verified assets are present, or delete only the incomplete draft (keep its Git tag) and rerun the failed publishing job. For a new build of already published code, use a new version and tag rather than replacing existing assets.
 
-Local validation can check workflow syntax, packaging, and verification commands. The first GitHub tag run is still needed to exercise GitHub's OIDC signing and native hosted runners end to end; merely installing Tootles or pushing a branch does not create a signed release.
+Local validation can check workflow syntax, packaging, and verification commands, but only a GitHub tag run exercises OIDC signing and the native hosted runners. The v0.2.0 release (2026-11-24) was the first such run. Merely installing Tootles or pushing a branch does not create a signed release.
